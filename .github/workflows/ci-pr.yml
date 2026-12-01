@@ -204,7 +204,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: sbom cyclonedx
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           path: ./
           format: cyclonedx-json
